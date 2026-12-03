@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Adult Mobility Guide</title>
+<meta name="description" content="Plain-language comparisons of folding, everyday and heavy-duty mobility scooters, with specs, prices and links to the seller.">
+<link rel="canonical" href="https://adultmobilityguide.com/">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;600;700&display=swap">
+<style>
+/* Layout: one calm column. Big type, big buttons, comparison table first, then cards grouped by how you will use the scooter. */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --ink:#42434D; --muted:#42434D; --line:#d5d9e2;
+  --accent:#024FA7; --accent-ink:#ffffff; --accent-soft:#e8f0fa; --note-bg:#e8f0fa; --note-ink:#42434D;
+  --font-body:"Atkinson Hyperlegible","Segoe UI",Verdana,sans-serif;
+  --font-head:"Lexend","Atkinson Hyperlegible","Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:19px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto}
+h1,h2,h3,h4{font-family:var(--font-head);line-height:1.2;text-wrap:balance;margin:0}
+h1{font-size:clamp(1.9rem,5vw,2.9rem);font-weight:700}
+h2{font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:600}
+h3{font-size:1.3rem;font-weight:600}
+h4{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.35rem}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;color:var(--ink);background:var(--surface);padding:8px 12px;z-index:20}
+header.top{padding-block:14px;background:var(--accent);color:var(--accent-ink);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)))}
+header.top .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between}
+.logo{font-family:var(--font-head);font-weight:700;font-size:1.3rem;text-decoration:none;color:var(--accent-ink);display:flex;align-items:center;gap:10px}
+.logo svg{width:34px;height:34px;color:var(--accent-ink)}
+nav ul{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:0;padding:0}
+nav a{color:var(--accent-ink);font-weight:700;text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--accent-ink)}
+.menu-btn{display:none;align-items:center;justify-content:center;flex:none;width:48px;height:48px;padding:0;background:transparent;color:var(--accent-ink);border:2px solid var(--accent-ink);border-radius:10px;cursor:pointer}
+@media (max-width:760px){
+header.top .wrap{flex-wrap:nowrap;position:relative;gap:12px}
+.logo{min-width:0}
+.menu-btn{display:inline-flex}
+nav{display:none;position:absolute;right:0;top:calc(100% + 14px);min-width:230px;background:var(--accent);border:1px solid rgba(255,255,255,.4);border-top:0;border-radius:0 0 12px 12px;padding:6px;box-shadow:0 12px 28px rgba(0,0,0,.28);z-index:30}
+nav.open{display:block}
+nav ul{flex-direction:column;gap:0}
+nav a{display:block;padding:14px 16px;border-bottom:0;border-radius:8px}
+nav a:hover{background:rgba(255,255,255,.16)}
+}
+.hero{padding-block:44px 28px}
+.hero p{max-width:62ch;margin:16px 0 0;color:var(--muted)}
+.note{background:var(--note-bg);color:var(--note-ink);border-radius:8px;padding:7px 12px;margin:18px 0 0;max-width:60ch;font-size:.68rem;line-height:1.45}
+.hero-top{display:grid;grid-template-columns:1.15fr 1fr;gap:32px;align-items:center}
+.hero-top>*{min-width:0}
+.hero-img{margin:0}
+.hero-img img,.hero-img .ph{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.hero-img .ph{background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center}
+.hero-img .ph svg{width:55%;height:auto}
+@media (max-width:760px){.hero-top{grid-template-columns:1fr}}
+.note strong{font-weight:700}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:28px}
+.pick{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+.pick p{margin:6px 0 0;font-size:.95rem;color:var(--muted)}
+.pick a{font-family:var(--font-head);font-weight:600;font-size:1.05rem;display:block;margin-top:2px}
+.pick h4{margin-bottom:0}
+section{padding-block:40px}
+.lede{max-width:65ch;color:var(--muted);margin:10px 0 24px}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:980px;font-size:.95rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-family:var(--font-head);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--accent-soft)}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+tbody th a{font-weight:700;text-decoration:none}
+tbody th a:hover{text-decoration:underline}
+.filterbar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:0 0 16px}
+.fld{display:flex;flex-direction:column;gap:4px;min-width:0}
+.fld label{font-family:var(--font-head);font-weight:600;font-size:.9rem}
+.fld select{font:inherit;font-weight:700;color:var(--ink);background:var(--surface);border:2px solid var(--accent);border-radius:10px;padding:10px 14px;min-height:52px;width:100%;cursor:pointer}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}
+.filters button{font:inherit;font-weight:700;padding:10px 18px;border-radius:999px;border:2px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;min-height:48px}
+.filters button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0;scroll-margin-top:16px}
+.card-art{background:var(--accent-soft);display:flex;align-items:center;justify-content:space-between;padding:14px 18px;color:var(--accent)}
+.card-photo{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.kindonly{justify-content:flex-start;padding-block:10px}
+.thumb{display:block;width:80px;height:60px;object-fit:cover;border-radius:6px}
+.thumb.ph{background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center}
+.thumb.ph svg{width:48px;height:30px}
+td.tc{width:96px;padding-right:0}
+.sr{position:absolute;left:-999px}
+.art{width:140px;height:88px}
+.kind{font-family:var(--font-head);font-size:.8rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--ink);text-align:right}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:14px;flex:1}
+.brand{margin:0;font-size:.85rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.price{margin:0;font-family:var(--font-head);font-weight:700;font-size:1.5rem}
+.price span{display:block;font-family:var(--font-body);font-weight:400;font-size:.8rem;color:var(--muted)}
+.specs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 16px;margin:0;padding:14px 0;border-block:1px solid var(--line)}
+.specs div{min-width:0}
+.specs dt{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.specs dd{margin:0;font-weight:700;font-size:.98rem;overflow-wrap:anywhere}
+.take{margin:0}
+.pc{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.pc ul{margin:0;padding-left:1.1rem;font-size:.95rem}
+.pc li{margin-bottom:4px}
+.pros li::marker{color:var(--accent)}
+.btns{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px}
+.btns .btn{flex:1 1 190px;margin-top:0}
+.btn{margin-top:auto;display:block;text-align:center;font-family:var(--font-head);font-weight:600;font-size:1.05rem;text-decoration:none;
+  background:var(--accent);color:var(--accent-ink);padding:16px 20px;border-radius:10px;min-height:56px}
+.btn:hover{filter:brightness(1.08)}
+.btn.off{background:transparent;color:var(--ink);border:2px solid var(--line);font-weight:500;font-size:.95rem;display:flex;align-items:center;justify-content:center}
+.btn.off:hover{filter:none}
+.guide{background:var(--surface);border-block:1px solid var(--line)}
+.q{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:22px}
+.q div{min-width:0}
+.q h3{font-size:1.1rem;margin-bottom:6px}
+.q p{margin:0;color:var(--muted);font-size:.98rem}
+.prose{max-width:70ch}
+.prose h2{margin-bottom:12px}
+.prose p{margin:0 0 14px}
+footer{padding-block:32px 48px;color:var(--muted);font-size:.9rem}
+@media (max-width:520px){body{font-size:18px}.specs{grid-template-columns:1fr 1fr}.art{width:110px;height:70px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="scooter" viewBox="0 0 160 100"><g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="36" cy="74" r="15"/><circle cx="126" cy="74" r="13"/><path d="M40 62h78"/><path d="M30 30v24h38"/><path d="M118 62l-9-40"/><path d="M96 22h26"/></g></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top"><div class="wrap">
+<a class="logo" href="#top"><svg viewBox="0 0 160 100" aria-hidden="true"><use href="#scooter"/></svg>Adult Mobility Guide</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+<nav id="mainnav" aria-label="Main"><ul><li><a href="#compare">Compare</a></li><li><a href="#picks">Scooters</a></li><li><a href="#guide">Buying guide</a></li><li><a href="#disclosure">Disclosure</a></li></ul></nav>
+</div></header>
+
+<main id="main">
+<div class="wrap hero" id="top">
+<div class="hero-top"><div class="hero-text">
+<h1>Mobility scooters, compared in plain language</h1>
+<p>Fourteen folding, everyday and heavy-duty scooters, with the numbers that matter: weight capacity in pounds, range in miles, top speed and how much the heavy pieces weigh. Each one links to the seller so you can check the current price.</p>
+</div>
+<figure class="hero-img"><img src="img/hero.jpg" alt="Four folding mobility scooters parked side by side on a sunny park path" width="1000" height="747" fetchpriority="high"></figure></div>
+<p class="note"><strong>Affiliate disclosure:</strong> We may earn a commission when you buy through links to Electric Wheelchairs USA or 1-800-Wheelchair, at no extra cost to you. We have not tested these scooters; our notes come from manufacturer and seller specs. Not medical advice: ask your doctor or physical therapist what suits you.</p>
+</div>
+
+<section id="compare"><div class="wrap">
+<h2>All fourteen 4-wheel scooters at a glance</h2>
+<p class="lede">Swipe sideways on a phone. Prices are the lowest "from" price seen on December 2, 2026 and change often. Range depends on rider weight, hills and battery age.</p>
+<div class="filterbar" role="group" aria-label="Filter and sort the scooters">
+<div class="fld"><label for="typefilter">Filter by type</label><select id="typefilter"><option value="all">All types</option><option value="travel">Travel &amp; fold</option><option value="daily">Everyday</option><option value="heavy">Heavy duty</option></select></div>
+<div class="fld"><label for="brandfilter">Brand</label><select id="brandfilter"><option value="all">All brands</option><option value="Drive Medical">Drive Medical</option><option value="EV Rider">EV Rider</option><option value="Enhance Mobility">Enhance Mobility</option><option value="FreeRider USA">FreeRider USA</option><option value="Golden Technologies">Golden Technologies</option><option value="Green Transporter">Green Transporter</option><option value="Metro Mobility">Metro Mobility</option><option value="Pride Mobility">Pride Mobility</option><option value="Red Elephant">Red Elephant</option></select></div>
+<div class="fld"><label for="capfilter">Capacity</label><select id="capfilter"><option value="all">Any capacity</option><option value="le300">Up to 300 lb</option><option value="gt300">Over 300 lb (heavy duty)</option></select></div>
+<div class="fld"><label for="sortby">Sort by</label><select id="sortby"><option value="default">Our order</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option></select></div>
+</div>
+<p id="nomatch" class="lede" hidden>No scooters match these filters. Try choosing "All" in one of them.</p>
+
+<div class="tablebox" tabindex="0" role="region" aria-label="Scooter comparison table">
+<table><thead><tr><th scope="col"><span class="sr">Photo</span></th><th scope="col">Scooter</th><th scope="col">Brand</th><th scope="col">Type</th><th scope="col">Capacity</th><th scope="col">Range</th><th scope="col">Top speed</th><th scope="col">Price from</th></tr></thead>
+<tbody><tr data-cat="travel" data-brand="Golden Technologies" data-cap="300" data-price="2132" data-i="0"><td class="tc"><a href="#p0" tabindex="-1"><img class="thumb" src="img/p0-t.jpg" alt="Golden Buzzaround CarryOn GB120" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p0">Golden Buzzaround CarryOn GB120</a></th><td>Golden Technologies</td><td>Travel &amp; fold</td><td>300 lb</td><td>14 mi</td><td>3.6 mph</td><td>$2,132</td></tr><tr data-cat="travel" data-brand="EV Rider" data-cap="250" data-price="2250" data-i="1"><td class="tc"><a href="#p1" tabindex="-1"><img class="thumb" src="img/p1-t.jpg" alt="EV Rider Transport AF+" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p1">EV Rider Transport AF+</a></th><td>EV Rider</td><td>Travel &amp; fold</td><td>250 lb</td><td>10-15 mi</td><td>See product page</td><td>$2,250</td></tr><tr data-cat="travel" data-brand="EV Rider" data-cap="250" data-price="1695" data-i="2"><td class="tc"><a href="#p2" tabindex="-1"><img class="thumb" src="img/p2-t.jpg" alt="EV Rider Transport Plus" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p2">EV Rider Transport Plus</a></th><td>EV Rider</td><td>Travel &amp; fold</td><td>250 lb</td><td>10-15 mi</td><td>4 mph</td><td>$1,695</td></tr><tr data-cat="travel" data-brand="FreeRider USA" data-cap="320" data-price="1799" data-i="3"><td class="tc"><a href="#p3" tabindex="-1"><img class="thumb" src="img/p3-t.jpg" alt="FreeRider Luggie Classic II" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p3">FreeRider Luggie Classic II</a></th><td>FreeRider USA</td><td>Travel &amp; fold</td><td>320 lb</td><td>10-15 mi</td><td>4 mph</td><td>$1,799</td></tr><tr data-cat="travel" data-brand="Enhance Mobility" data-cap="300" data-price="2775" data-i="4"><td class="tc"><a href="#p4" tabindex="-1"><img class="thumb" src="img/p4-t.jpg" alt="Enhance Mobility Transformer 2 (S3026)" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p4">Enhance Mobility Transformer 2 (S3026)</a></th><td>Enhance Mobility</td><td>Travel &amp; fold</td><td>300 lb</td><td>13.5 mi</td><td>3.75 mph</td><td>$2,775</td></tr><tr data-cat="daily" data-brand="Golden Technologies" data-cap="350" data-price="1963" data-i="5"><td class="tc"><a href="#p5" tabindex="-1"><img class="thumb" src="img/p5-t.jpg" alt="Golden Buzzaround EX (GB148)" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p5">Golden Buzzaround EX (GB148)</a></th><td>Golden Technologies</td><td>Everyday</td><td>350 lb</td><td>18 mi</td><td>5 mph</td><td>$1,963</td></tr><tr data-cat="daily" data-brand="Pride Mobility" data-cap="400" data-price="2849" data-i="6"><td class="tc"><a href="#p6" tabindex="-1"><img class="thumb" src="img/p6-t.jpg" alt="Pride Victory Platinum (SC710PLA)" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p6">Pride Victory Platinum (SC710PLA)</a></th><td>Pride Mobility</td><td>Everyday</td><td>400 lb</td><td>15.5 mi</td><td>Up to 6 mph</td><td>$2,849</td></tr><tr data-cat="daily" data-brand="Pride Mobility" data-cap="400" data-price="2529" data-i="7"><td class="tc"><a href="#p7" tabindex="-1"><img class="thumb" src="img/p7-t.jpg" alt="Pride Victory 10 (SC710)" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p7">Pride Victory 10 (SC710)</a></th><td>Pride Mobility</td><td>Everyday</td><td>400 lb</td><td>Up to 15.5 mi</td><td>Up to 5.3 mph</td><td>$2,529</td></tr><tr data-cat="daily" data-brand="Drive Medical" data-cap="300" data-price="849" data-i="8"><td class="tc"><a href="#p8" tabindex="-1"><img class="thumb" src="img/p8-t.jpg" alt="Drive Medical Scout LT 4" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p8">Drive Medical Scout LT 4</a></th><td>Drive Medical</td><td>Everyday</td><td>300 lb</td><td>9 mi (14 mi with extended battery)</td><td>4.25 mph</td><td>$849</td></tr><tr data-cat="heavy" data-brand="Golden Technologies" data-cap="500" data-price="3794" data-i="9"><td class="tc"><a href="#p9" tabindex="-1"><img class="thumb" src="img/p9-t.jpg" alt="Golden Avenger (GA541)" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p9">Golden Avenger (GA541)</a></th><td>Golden Technologies</td><td>Heavy duty</td><td>500 lb</td><td>18 mi</td><td>7 mph</td><td>$3,794</td></tr><tr data-cat="heavy" data-brand="Metro Mobility" data-cap="" data-price="2399" data-i="10"><td class="tc"><a href="#p10" tabindex="-1"><img class="thumb" src="img/p10-t.jpg" alt="Metro Mobility S500 Bariatric" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p10">Metro Mobility S500 Bariatric</a></th><td>Metro Mobility</td><td>Heavy duty</td><td>See product page</td><td>Up to 28 mi (seller claim)</td><td>See product page</td><td>$2,399</td></tr><tr data-cat="heavy" data-brand="Green Transporter" data-cap="500" data-price="4495" data-i="11"><td class="tc"><a href="#p11" tabindex="-1"><img class="thumb" src="img/p11-t.jpg" alt="Green Transporter Cheeta Ninja" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p11">Green Transporter Cheeta Ninja</a></th><td>Green Transporter</td><td>Heavy duty</td><td>500 lb</td><td>Up to 25 mi</td><td>Listings vary</td><td>$4,495</td></tr><tr data-cat="travel" data-brand="Pride Mobility" data-cap="325" data-price="1623" data-i="12"><td class="tc"><a href="#p12" tabindex="-1"><img class="thumb" src="img/p12-t.jpg" alt="Pride Go-Go Endurance Li" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p12">Pride Go-Go Endurance Li</a></th><td>Pride Mobility</td><td>Travel &amp; fold</td><td>325 lb</td><td>5-7 mi (standard battery)</td><td>About 4 mph</td><td>$1,623</td></tr><tr data-cat="heavy" data-brand="Red Elephant" data-cap="500" data-price="3499" data-i="13"><td class="tc"><a href="#p13" tabindex="-1"><img class="thumb" src="img/p13-t.jpg" alt="Red Elephant Heavy-Duty" width="80" height="60" loading="lazy"></a></td><th scope="row"><a href="#p13">Red Elephant Heavy-Duty</a></th><td>Red Elephant</td><td>Heavy duty</td><td>500 lb</td><td>Up to 43 mi (seller claim)</td><td>Up to 15 mph (seller claim)</td><td>$3,499</td></tr></tbody></table></div>
+</div></section>
+
+<div id="picks"></div>
+<section class="group" data-group="travel"><div class="wrap"><h2>Travel and folding scooters</h2><p class="lede">Light enough to lift into a trunk, and several are approved for flights and cruises. Fold type matters most: automatic models fold with a button, manual ones need a little lifting.</p><div class="cards"><article class="card" id="p0" data-cat="travel" data-brand="Golden Technologies" data-cap="300" data-price="2132" data-i="0">
+<img class="card-photo" src="img/p0.jpg" alt="Golden Buzzaround CarryOn GB120" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">Folding, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">Golden Technologies</p>
+<h3>Golden Buzzaround CarryOn GB120</h3>
+<p class="price">From $2,132<span> at Electric Wheelchairs USA, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>300 lb</dd></div><div><dt>Range</dt><dd>14 mi</dd></div><div><dt>Top speed</dt><dd>3.6 mph</dd></div><div><dt>Weight</dt><dd>47.5 lb heaviest piece</dd></div></dl>
+<p class="take">A light option for flights and cruises. It folds flat, and the heaviest piece is about 47 lb without the seat and batteries. The airline-approved battery gives roughly half the standard range, so plan longer days around that.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>Airline-approved battery option</li><li>Seat and batteries come off in seconds</li><li>USB charging port and LED lights</li><li>Retailer lists a 1-year in-home service contract</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>Top speed is only 3.6 mph</li><li>Range drops with the airline battery</li></ul></div></div>
+<div class="btns"><a class="btn" data-slug="golden-technologies-buzzaround-carry-on-folding-mobility-scooter" href="https://www.electricwheelchairsusa.com/products/golden-technologies-buzzaround-carry-on-folding-mobility-scooter" target="_blank" rel="sponsored noopener">See current price at Electric Wheelchairs USA</a><a class="btn" data-m="1800" href="https://www.1800wheelchair.com/product/golden-buzzaround-carryon-4-wheel-scooter" target="_blank" rel="sponsored noopener">See current price at 1800wheelchair</a></div>
+</div></article><article class="card" id="p1" data-cat="travel" data-brand="EV Rider" data-cap="250" data-price="2250" data-i="1">
+<img class="card-photo" src="img/p1.jpg" alt="EV Rider Transport AF+" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">Auto-folding, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">EV Rider</p>
+<h3>EV Rider Transport AF+</h3>
+<p class="price">From $2,250<span> at Electric Wheelchairs USA, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>250 lb</dd></div><div><dt>Range</dt><dd>10-15 mi</dd></div><div><dt>Top speed</dt><dd>See product page</dd></div><div><dt>Weight</dt><dd>About 49 lb total</dd></div></dl>
+<p class="take">Folds and unfolds at the push of a button on a remote, which helps if bending or lifting is hard. At about 49 lb it is one of the lightest scooters here. The 250 lb limit rules it out for some riders.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>One-button remote folding</li><li>About 49 lb total</li><li>Electromagnetic brakes</li><li>Three-year limited warranty listed by several sellers</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>250 lb weight limit</li><li>Highest price in the folding group apart from the Transformer 2</li></ul></div></div>
+<div class="btns"><a class="btn" data-slug="ev-rider-transport-af-folding-electric-scooter" href="https://www.electricwheelchairsusa.com/products/ev-rider-transport-af-folding-electric-scooter" target="_blank" rel="sponsored noopener">See current price at Electric Wheelchairs USA</a><a class="btn" data-m="1800" href="https://www.1800wheelchair.com/product/ev-rider-transport-af-3-wheeled-scooter/" target="_blank" rel="sponsored noopener">See current price at 1800wheelchair</a></div>
+</div></article><article class="card" id="p2" data-cat="travel" data-brand="EV Rider" data-cap="250" data-price="1695" data-i="2">
+<img class="card-photo" src="img/p2.jpg" alt="EV Rider Transport Plus" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">Manual folding, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">EV Rider</p>
+<h3>EV Rider Transport Plus</h3>
+<p class="price">From $1,695<span> at Electric Wheelchairs USA, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>250 lb</dd></div><div><dt>Range</dt><dd>10-15 mi</dd></div><div><dt>Top speed</dt><dd>4 mph</dd></div><div><dt>Weight</dt><dd>46 lb without seat and battery</dd></div></dl>
+<p class="take">The lowest-priced true folding scooter on this page. You fold it by hand in a few steps, so it suits riders who can lift and bend a little. The brochure lists 46 lb with the seat and batteries removed.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>Lowest price of the folding models</li><li>Folds in a few simple steps</li><li>Digital display and simple controls</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>Manual folding takes some effort</li><li>250 lb weight limit</li></ul></div></div>
+<div class="btns"><a class="btn" data-slug="ev-rider-transport-plus-folding-mobility-scooter" href="https://www.electricwheelchairsusa.com/products/ev-rider-transport-plus-folding-mobility-scooter" target="_blank" rel="sponsored noopener">See current price at Electric Wheelchairs USA</a><a class="btn" data-m="1800" href="https://www.1800wheelchair.com/product/ev-rider-transport-plus-foldable-scooter/" target="_blank" rel="sponsored noopener">See current price at 1800wheelchair</a></div>
+</div></article><article class="card" id="p3" data-cat="travel" data-brand="FreeRider USA" data-cap="320" data-price="1799" data-i="3">
+<img class="card-photo" src="img/p3.jpg" alt="FreeRider Luggie Classic II" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">Folding, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">FreeRider USA</p>
+<h3>FreeRider Luggie Classic II</h3>
+<p class="price">From $1,799<span> at Electric Wheelchairs USA, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>320 lb</dd></div><div><dt>Range</dt><dd>10-15 mi</dd></div><div><dt>Top speed</dt><dd>4 mph</dd></div><div><dt>Weight</dt><dd>51.7 lb without battery</dd></div></dl>
+<p class="take">A higher weight limit than most travel scooters (320 lb) at a mid-range price. It uses a 15Ah sealed lead-acid battery that weighs about 20 lb, which is airline-approved but heavier than lithium. Sellers quote different ranges, so check the page.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>320 lb weight capacity</li><li>Flat-free polyurethane tires</li><li>3-year frame warranty</li><li>Airline-approved battery</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>Lead-acid battery adds weight</li><li>Range figures vary between sellers</li></ul></div></div>
+<div class="btns"><a class="btn" data-slug="freerider-luggie-classic-ii-travel-scooter" href="https://www.electricwheelchairsusa.com/products/freerider-luggie-classic-ii-travel-scooter" target="_blank" rel="sponsored noopener">See current price at Electric Wheelchairs USA</a><span class="btn off" aria-disabled="true">Not listed at 1800wheelchair</span></div>
+</div></article><article class="card" id="p4" data-cat="travel" data-brand="Enhance Mobility" data-cap="300" data-price="2775" data-i="4">
+<img class="card-photo" src="img/p4.jpg" alt="Enhance Mobility Transformer 2 (S3026)" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">Auto-folding, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">Enhance Mobility</p>
+<h3>Enhance Mobility Transformer 2 (S3026)</h3>
+<p class="price">From $2,775<span> at Electric Wheelchairs USA, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>300 lb</dd></div><div><dt>Range</dt><dd>13.5 mi</dd></div><div><dt>Top speed</dt><dd>3.75 mph</dd></div><div><dt>Weight</dt><dd>55 lb without battery</dd></div></dl>
+<p class="take">Folds into a shape you can pull like a suitcase, which makes airports and cruise terminals easier. It is the most expensive of the travel group and one of the slower ones, so it pays off mainly if you travel often.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>Rolls on its wheels when folded</li><li>Airline-approved lithium battery</li><li>2-year electronics warranty, limited lifetime frame</li><li>Retailer lists a 1-year in-home service contract</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>Highest price in the travel group</li><li>Top speed 3.75 mph</li></ul></div></div>
+<div class="btns"><a class="btn" data-slug="enhance-mobility-transformer-2-four-wheel-scooter-s3026" href="https://www.electricwheelchairsusa.com/products/enhance-mobility-transformer-2-four-wheel-scooter-s3026" target="_blank" rel="sponsored noopener">See current price at Electric Wheelchairs USA</a><a class="btn" data-m="1800" href="https://www.1800wheelchair.com/product/enhance-mobility-transformer-scooter/" target="_blank" rel="sponsored noopener">See current price at 1800wheelchair</a></div>
+</div></article><article class="card" id="p12" data-cat="travel" data-brand="Pride Mobility" data-cap="325" data-price="1623" data-i="12">
+<img class="card-photo" src="img/p12.jpg" alt="Pride Go-Go Endurance Li" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">Disassembles, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">Pride Mobility</p>
+<h3>Pride Go-Go Endurance Li</h3>
+<p class="price">From $1,623<span> at Electric Wheelchairs USA, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>325 lb</dd></div><div><dt>Range</dt><dd>5-7 mi (standard battery)</dd></div><div><dt>Top speed</dt><dd>About 4 mph</dd></div><div><dt>Weight</dt><dd>40.75 lb heaviest piece</dd></div></dl>
+<p class="take">A travel scooter that does not fold: it comes apart into five pieces with a tool-free, one-hand release, and the heaviest piece is about 41 lb. It has a higher weight limit (325 lb) than most travel models. The standard 8Ah lithium battery is airline-safe, but the optional larger 16Ah battery is not, so check with your airline before flying.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>325 lb weight capacity</li><li>Five pieces, heaviest about 41 lb</li><li>Front and rear suspension</li><li>Lifetime limited frame warranty and 1 year of in-home service listed</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>Does not fold, so assembly is needed each trip</li><li>Standard battery range is short, about 5 to 7 miles</li><li>The 16Ah battery that doubles range is not airline-approved</li></ul></div></div>
+<div class="btns"><a class="btn" data-slug="pride-mobility-go-go-endurance-li-travel-mobility-scooter" href="https://www.electricwheelchairsusa.com/products/pride-mobility-go-go-endurance-li-travel-mobility-scooter" target="_blank" rel="sponsored noopener">See current price at Electric Wheelchairs USA</a><a class="btn" data-m="1800" href="https://www.1800wheelchair.com/product/pride-go-go-endurance-li-scooter" target="_blank" rel="sponsored noopener">See current price at 1800wheelchair</a></div>
+</div></article></div></div></section><section class="group" data-group="daily"><div class="wrap"><h2>Everyday 4-wheel scooters</h2><p class="lede">Longer range and a steadier ride for everyday errands. They break into pieces for the car instead of folding.</p><div class="cards"><article class="card" id="p5" data-cat="daily" data-brand="Golden Technologies" data-cap="350" data-price="1963" data-i="5">
+<img class="card-photo" src="img/p5.jpg" alt="Golden Buzzaround EX (GB148)" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">Disassembles, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">Golden Technologies</p>
+<h3>Golden Buzzaround EX (GB148)</h3>
+<p class="price">From $1,963<span> at Electric Wheelchairs USA, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>350 lb</dd></div><div><dt>Range</dt><dd>18 mi</dd></div><div><dt>Top speed</dt><dd>5 mph</dd></div><div><dt>Weight</dt><dd>53 lb heaviest piece</dd></div></dl>
+<p class="take">A good fit if you want one scooter for daily errands that still goes in a car trunk. It breaks into five pieces, the heaviest about 53 lb, and has spring suspension front and rear. It is not marketed as an airline scooter.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>18-mile range</li><li>Full suspension and LED lighting</li><li>350 lb capacity</li><li>Retailer lists a 1-year in-home service contract</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>Not designed for air travel</li><li>Turning circle is wide, so measure your tight spots</li></ul></div></div>
+<div class="btns"><a class="btn" data-slug="golden-technologies-buzzaround-ex-4-wheel-mobility-scooter-gb148" href="https://www.electricwheelchairsusa.com/products/golden-technologies-buzzaround-ex-4-wheel-mobility-scooter-gb148" target="_blank" rel="sponsored noopener">See current price at Electric Wheelchairs USA</a><a class="btn" data-m="1800" href="https://www.1800wheelchair.com/product/golden-buzzaround-ex-4-wheel-scooter/" target="_blank" rel="sponsored noopener">See current price at 1800wheelchair</a></div>
+</div></article><article class="card" id="p6" data-cat="daily" data-brand="Pride Mobility" data-cap="400" data-price="2849" data-i="6">
+<img class="card-photo" src="img/p6.jpg" alt="Pride Victory Platinum (SC710PLA)" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">Disassembles, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">Pride Mobility</p>
+<h3>Pride Victory Platinum (SC710PLA)</h3>
+<p class="price">From $2,849<span> at Electric Wheelchairs USA, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>400 lb</dd></div><div><dt>Range</dt><dd>15.5 mi</dd></div><div><dt>Top speed</dt><dd>Up to 6 mph</dd></div><div><dt>Weight</dt><dd>188 lb total</dd></div></dl>
+<p class="take">Pride&#x27;s EZ Turn design gives a 45.5-inch turning radius with four-wheel stability, which helps in stores and hallways. Assembled in the U.S., with front and rear suspension and magnetic charging. It is heavy to move.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>400 lb capacity</li><li>Tight turning for a 4-wheel model</li><li>Front and rear suspension</li><li>Lifetime limited warranty listed</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>188 lb total weight</li><li>Pieces still need lifting for transport</li></ul></div></div>
+<div class="btns"><a class="btn" data-slug="pride-mobility-victory-platinum-4-wheel-mobility-scooter-sc710pla" href="https://www.electricwheelchairsusa.com/products/pride-mobility-victory-platinum-4-wheel-mobility-scooter-sc710pla" target="_blank" rel="sponsored noopener">See current price at Electric Wheelchairs USA</a><a class="btn" data-m="1800" href="https://www.1800wheelchair.com/product/pride-victory-platinum-4-wheel-scooter" target="_blank" rel="sponsored noopener">See current price at 1800wheelchair</a></div>
+</div></article><article class="card" id="p7" data-cat="daily" data-brand="Pride Mobility" data-cap="400" data-price="2529" data-i="7">
+<img class="card-photo" src="img/p7.jpg" alt="Pride Victory 10 (SC710)" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">Disassembles, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">Pride Mobility</p>
+<h3>Pride Victory 10 (SC710)</h3>
+<p class="price">From $2,529<span> at Electric Wheelchairs USA, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>400 lb</dd></div><div><dt>Range</dt><dd>Up to 15.5 mi</dd></div><div><dt>Top speed</dt><dd>Up to 5.3 mph</dd></div><div><dt>Weight</dt><dd>63 lb heaviest piece</dd></div></dl>
+<p class="take">A sturdy everyday scooter with a 400 lb weight limit and Pride&#x27;s EZ Turn design, which gives a 45.5 inch turning radius. It comes apart into five pieces with a one-hand release for the car. The heaviest piece (the front section) is 63 lb, so loading it needs some strength or a lift. Its top speed is a bit lower than the Victory Platinum&#x27;s.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>400 lb weight capacity</li><li>Lifetime limited warranty on the frame</li><li>45.5 inch turning radius</li><li>Breaks into five pieces with one-hand release</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>Heaviest piece is 63 lb</li><li>About 185 lb total with batteries</li><li>Batteries are covered for 6 months, by the battery maker</li></ul></div></div>
+<div class="btns"><a class="btn" data-slug="pride-victory-10-4-wheel-power-scooter-sc710" href="https://www.electricwheelchairsusa.com/products/pride-victory-10-4-wheel-power-scooter-sc710" target="_blank" rel="sponsored noopener">See current price at Electric Wheelchairs USA</a><a class="btn" data-m="1800" href="https://www.1800wheelchair.com/product/pride-victory-10-4-wheel-scooter-10-tires" target="_blank" rel="sponsored noopener">See current price at 1800wheelchair</a></div>
+</div></article><article class="card" id="p8" data-cat="daily" data-brand="Drive Medical" data-cap="300" data-price="849" data-i="8">
+<img class="card-photo" src="img/p8.jpg" alt="Drive Medical Scout LT 4" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">Disassembles, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">Drive Medical</p>
+<h3>Drive Medical Scout LT 4</h3>
+<p class="price">From $849<span> at Electric Wheelchairs USA, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>300 lb</dd></div><div><dt>Range</dt><dd>9 mi (14 mi with extended battery)</dd></div><div><dt>Top speed</dt><dd>4.25 mph</dd></div><div><dt>Weight</dt><dd>Breaks into light pieces</dd></div></dl>
+<p class="take">The lowest price here, and a sensible first scooter for short trips, shopping and visits. Range is 9 miles on the standard 12Ah battery, so long days need the extended 20Ah option.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>Lowest price on this page</li><li>Disassembles for trunk transport</li><li>Adjustable seat and armrests</li><li>Lifetime frame, 2-year electronics warranty</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>9-mile standard range</li><li>Compact, so less legroom than full-size models</li></ul></div></div>
+<div class="btns"><a class="btn" data-slug="drive-medical-scout-lt-4-compact-travel-power-scooter" href="https://www.electricwheelchairsusa.com/products/drive-medical-scout-lt-4-compact-travel-power-scooter" target="_blank" rel="sponsored noopener">See current price at Electric Wheelchairs USA</a><a class="btn" data-m="1800" href="https://www.1800wheelchair.com/product/drive-scout-lt-4-wheel-mobility-scooter" target="_blank" rel="sponsored noopener">See current price at 1800wheelchair</a></div>
+</div></article></div></div></section><section class="group" data-group="heavy"><div class="wrap"><h2>Heavy-duty and all-terrain scooters</h2><p class="lede">Higher weight limits and bigger tires for outdoor use. Plan for a ramp, a lift or a large vehicle.</p><div class="cards"><article class="card" id="p9" data-cat="heavy" data-brand="Golden Technologies" data-cap="500" data-price="3794" data-i="9">
+<img class="card-photo" src="img/p9.jpg" alt="Golden Avenger (GA541)" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">Heavy-duty, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">Golden Technologies</p>
+<h3>Golden Avenger (GA541)</h3>
+<p class="price">From $3,794<span> at Electric Wheelchairs USA, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>500 lb</dd></div><div><dt>Range</dt><dd>18 mi</dd></div><div><dt>Top speed</dt><dd>7 mph</dd></div><div><dt>Weight</dt><dd>About 265 lb total</dd></div></dl>
+<p class="take">A rugged 500 lb scooter with oversized tires and a roomy seat, rated for 8-degree inclines. It needs a large vehicle and a lift to transport. The retailer lists a 1-year in-home service contract.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>500 lb weight capacity</li><li>7 mph top speed</li><li>Oversized tires, full lighting, removable basket</li><li>Retailer lists a 1-year in-home service contract</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>Not a trunk-friendly scooter</li><li>Highest price of the daily and heavy-duty models except the Ninja</li></ul></div></div>
+<div class="btns"><a class="btn" data-slug="golden-technologies-avenger-500lb-capacity-4-wheel-scooter-ga541" href="https://www.electricwheelchairsusa.com/products/golden-technologies-avenger-500lb-capacity-4-wheel-scooter-ga541" target="_blank" rel="sponsored noopener">See current price at Electric Wheelchairs USA</a><a class="btn" data-m="1800" href="https://www.1800wheelchair.com/product/golden-avenger-4-wheel-scooter" target="_blank" rel="sponsored noopener">See current price at 1800wheelchair</a></div>
+</div></article><article class="card" id="p10" data-cat="heavy" data-brand="Metro Mobility" data-cap="" data-price="2399" data-i="10">
+<img class="card-photo" src="img/p10.jpg" alt="Metro Mobility S500 Bariatric" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">Heavy-duty, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">Metro Mobility</p>
+<h3>Metro Mobility S500 Bariatric</h3>
+<p class="price">From $2,399<span> at Electric Wheelchairs USA, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>See product page</dd></div><div><dt>Range</dt><dd>Up to 28 mi (seller claim)</dd></div><div><dt>Top speed</dt><dd>See product page</dd></div><div><dt>Weight</dt><dd>60 lb heaviest piece</dd></div></dl>
+<p class="take">A lower-priced full-size scooter with a padded seat, headrest, large rear basket and LCD display. Specs differ between sellers, so confirm weight capacity and range on the product page before buying.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>Lower price than other heavy-duty models</li><li>Large rear basket, cup holders, USB port</li><li>Sliding swivel seat with flip-up armrests</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>Warranty is 1 year on electronics and drivetrain</li><li>Seller specs vary, so verify them</li></ul></div></div>
+<div class="btns"><a class="btn" data-slug="metro-mobility-s500-bariatric-4-wheel-mobility-scooter" href="https://www.electricwheelchairsusa.com/products/metro-mobility-s500-bariatric-4-wheel-mobility-scooter" target="_blank" rel="sponsored noopener">See current price at Electric Wheelchairs USA</a><span class="btn off" aria-disabled="true">Not listed at 1800wheelchair</span></div>
+</div></article><article class="card" id="p11" data-cat="heavy" data-brand="Green Transporter" data-cap="500" data-price="4495" data-i="11">
+<img class="card-photo" src="img/p11.jpg" alt="Green Transporter Cheeta Ninja" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">All-terrain, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">Green Transporter</p>
+<h3>Green Transporter Cheeta Ninja</h3>
+<p class="price">From $4,495<span> at Electric Wheelchairs USA, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>500 lb</dd></div><div><dt>Range</dt><dd>Up to 25 mi</dd></div><div><dt>Top speed</dt><dd>Listings vary</dd></div><div><dt>Weight</dt><dd>Very heavy</dd></div></dl>
+<p class="take">An off-road scooter with 15 x 6 inch turf tires and independent suspension, built for grass, gravel and golf-course paths. It is large and not meant for indoor use. Sellers list top speeds from 8 to 16 mph, so check before you buy.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>500 lb capacity and up to 25 miles</li><li>All-terrain tires and independent suspension</li><li>Swivel seat, seat belt, LED lights</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>Too large for most indoor use</li><li>Highest price on this page</li><li>Top speed varies by listing</li></ul></div></div>
+<div class="btns"><a class="btn" data-slug="green-transporter-cheeta-ninja-all-terrain-mobility-scooter" href="https://www.electricwheelchairsusa.com/products/green-transporter-cheeta-ninja-all-terrain-mobility-scooter" target="_blank" rel="sponsored noopener">See current price at Electric Wheelchairs USA</a><span class="btn off" aria-disabled="true">Not listed at 1800wheelchair</span></div>
+</div></article><article class="card" id="p13" data-cat="heavy" data-brand="Red Elephant" data-cap="500" data-price="3499" data-i="13">
+<img class="card-photo" src="img/p13.jpg" alt="Red Elephant Heavy-Duty" width="800" height="600" loading="lazy"><div class="card-art kindonly"><span class="kind">Heavy-duty, 4-wheel</span></div>
+<div class="card-body">
+<p class="brand">Red Elephant</p>
+<h3>Red Elephant Heavy-Duty</h3>
+<p class="price">From $3,499<span> at 1-800-Wheelchair, checked Dec 2, 2026</span></p>
+<dl class="specs"><div><dt>Capacity</dt><dd>500 lb</dd></div><div><dt>Range</dt><dd>Up to 43 mi (seller claim)</dd></div><div><dt>Top speed</dt><dd>Up to 15 mph (seller claim)</dd></div><div><dt>Weight</dt><dd>257 lb total</dd></div></dl>
+<p class="take">A large outdoor scooter with 14 inch front and 16 inch rear flat-free tires, 6 inches of ground clearance, lights, turn signals and mirrors. The 15 mph top speed and 43 mile range come from the seller and are far above typical mobility scooters, so check local rules for where you can ride it. At 257 lb total it is not a car-trunk scooter; plan on a ramp or a lift.</p>
+<div class="pc"><div><h4>Good</h4><ul class="pros"><li>500 lb weight capacity</li><li>Flat-free tires and 6 inch ground clearance</li><li>Headlights, turn signals and mirrors</li><li>Three-year limited frame warranty</li></ul></div><div><h4>Consider</h4><ul class="cons"><li>257 lb total, hard to transport</li><li>Large 92 inch turning radius</li><li>Batteries are covered for only 6 months</li><li>Seller allows returns only for defective, damaged or wrong items</li></ul></div></div>
+<div class="btns"><span class="btn off" aria-disabled="true">Not listed at Electric Wheelchairs USA</span><a class="btn" data-m="1800" href="https://www.1800wheelchair.com/product/red-elephant-heavy-duty-mobility-scooter" target="_blank" rel="sponsored noopener">See current price at 1800wheelchair</a></div>
+</div></article></div></div></section>
+
+<section class="guide" id="guide"><div class="wrap">
+<h2>How to choose a mobility scooter</h2>
+<p class="lede">Six questions narrow fourteen scooters down to two or three.</p>
+<div class="q">
+<div><h3>How much do you weigh, with what you carry?</h3><p>Every scooter has a weight capacity: 250 lb on the lightest folders, 300 to 400 lb on most full models, 500 lb on heavy-duty ones. Choose a limit comfortably above your weight plus bags.</p></div>
+<div><h3>How will it travel?</h3><p>A folding scooter fits a trunk in one piece. A disassembling scooter splits into parts, often with a heaviest piece of 45 to 60 lb. Check what you can lift. For flights, confirm the battery rules with your airline first.</p></div>
+<div><h3>How far will you go in a day?</h3><p>Quoted range is measured under ideal conditions. Hills, heavier riders and older batteries cut it. If a scooter lists 10 miles, plan on less for real outings.</p></div>
+<div><h3>Where will you ride?</h3><p>Smooth sidewalks and stores suit small-wheel travel scooters. Grass, gravel and slopes need larger tires and suspension, which means a bigger, heavier scooter.</p></div>
+<div><h3>Will it fit your home?</h3><p>Measure doorways and tight corners. Four-wheel scooters turn in a wider circle than three-wheel ones. A scooter that does not fit indoors tends to end up in the garage.</p></div>
+<div><h3>What does the warranty cover?</h3><p>Look at frame, electronics, motor and battery separately, because they often differ. Ask the seller what happens if the scooter needs service where you live.</p></div>
+</div>
+</div></section>
+
+<section id="disclosure"><div class="wrap prose">
+<h2>Affiliate disclosure</h2>
+<p>Adult Mobility Guide takes part in the Electric Wheelchairs USA affiliate program and may earn commissions from 1-800-Wheelchair links. When you click a link on this site and buy, we may receive a commission on the sale. You pay the same price either way.</p>
+<p>We do not sell scooters, and we are not Electric Wheelchairs USA. Prices, availability, warranties and specifications come from the seller and the manufacturers and can change without notice. Always confirm them on the seller's product page before you order. Nothing here is medical advice.</p>
+</div></section>
+
+<section id="about"><div class="wrap prose">
+<h2>About this site</h2>
+<p>Adult Mobility Guide collects the specs people ask about most (capacity, range, speed, weight and warranty) in one place, so you can compare scooters without opening a dozen tabs. Our notes summarize manufacturer and seller information. We have not driven these scooters.</p>
+<p>Contact: <span id="contact">add your email address here</span></p>
+</div></section>
+
+<section id="privacy"><div class="wrap prose">
+<h2>Privacy</h2>
+<p>This site does not ask for your name or payment details. When you click a link to Electric Wheelchairs USA, the seller and its affiliate software may place a cookie in your browser to credit us for a purchase. We may use basic analytics to see which pages are read. Review the seller's own privacy policy for how it handles your data.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p>Prices and specs were checked on December 2, 2026 against Electric Wheelchairs USA and manufacturer listings. They change, so confirm on the seller's page. &copy; 2026 Adult Mobility Guide.</p>
+</div></footer>
+
+<script>
+/* Set your affiliate ID here once the program approves you. The parameter name comes from your affiliate dashboard (?aff= on the program page, ?ref= in one listing). */
+var AFFILIATE_ID = "";
+var AFFILIATE_PARAM = "aff";
+(function () {
+  if (AFFILIATE_ID) {
+    document.querySelectorAll("a.btn[data-slug]").forEach(function (a) {
+      a.href = a.href.split("?")[0] + "?" + AFFILIATE_PARAM + "=" + encodeURIComponent(AFFILIATE_ID);
+    });
+  }
+  var mb = document.querySelector(".menu-btn"), mn = document.getElementById("mainnav");
+  function closeMenu() { if (!mn) return; mn.classList.remove("open"); mb.setAttribute("aria-expanded", "false"); mb.setAttribute("aria-label", "Open menu"); }
+  if (mb && mn) {
+    mb.addEventListener("click", function () {
+      var open = mn.classList.toggle("open");
+      mb.setAttribute("aria-expanded", open ? "true" : "false");
+      mb.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+    mn.addEventListener("click", function (e) { if (e.target.closest("a")) closeMenu(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeMenu(); });
+    document.addEventListener("click", function (e) { if (!e.target.closest("header.top")) closeMenu(); });
+  }
+  var ids = ["typefilter","brandfilter","capfilter","sortby"].map(function (i) { return document.getElementById(i); });
+  var type = ids[0], brand = ids[1], cap = ids[2], sort = ids[3];
+  var rows = Array.prototype.slice.call(document.querySelectorAll("#compare tbody tr"));
+  var cardLists = Array.prototype.slice.call(document.querySelectorAll("section.group .cards"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("article.card"));
+  var groups = Array.prototype.slice.call(document.querySelectorAll("section.group"));
+  var nomatch = document.getElementById("nomatch");
+  function ok(el) {
+    if (type.value !== "all" && el.dataset.cat !== type.value) return false;
+    if (brand.value !== "all" && el.dataset.brand !== brand.value) return false;
+    var c = parseInt(el.dataset.cap, 10);
+    if (cap.value === "le300" && !(c <= 300)) return false;
+    if (cap.value === "gt300" && !(c > 300)) return false;
+    return true;
+  }
+  function price(el) { var p = parseFloat(el.dataset.price); return isNaN(p) ? Infinity : p; }
+  function order(list) {
+    return list.slice().sort(function (a, b) {
+      if (sort.value === "asc") return price(a) - price(b) || a.dataset.i - b.dataset.i;
+      if (sort.value === "desc") return price(b) - price(a) || a.dataset.i - b.dataset.i;
+      return a.dataset.i - b.dataset.i;
+    });
+  }
+  function apply() {
+    rows.forEach(function (r) { r.hidden = !ok(r); });
+    cards.forEach(function (c) { c.hidden = !ok(c); });
+    var tb = rows[0] && rows[0].parentNode;
+    if (tb) order(rows).forEach(function (r) { tb.appendChild(r); });
+    cardLists.forEach(function (l) {
+      order(Array.prototype.slice.call(l.children)).forEach(function (c) { l.appendChild(c); });
+    });
+    groups.forEach(function (g) { g.hidden = !g.querySelector("article.card:not([hidden])"); });
+    if (nomatch) nomatch.hidden = rows.some(function (r) { return !r.hidden; });
+  }
+  ids.forEach(function (s) { if (s) s.addEventListener("change", apply); });
+})();
+</script>
+
+</body></html>

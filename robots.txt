@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adultmobilityguide.com/sitemap.xml
